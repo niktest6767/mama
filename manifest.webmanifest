@@ -1,0 +1,10 @@
+{
+  "name": "Leicht",
+  "short_name": "Leicht",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "scope": "./",
+  "description": "Private minimalistische Abnehm-App mit Punktebudget und Gewichtsverlauf."
+}
